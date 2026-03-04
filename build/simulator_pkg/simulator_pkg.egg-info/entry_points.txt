@@ -1,5 +1,0 @@
-[console_scripts]
-pub_auto_steering_angle = simulator_pkg.pub_auto_steering_angle:main
-pub_auto_throttle = simulator_pkg.pub_auto_throttle:main
-serial_bridge = simulator_pkg.serial_bridge:main
-

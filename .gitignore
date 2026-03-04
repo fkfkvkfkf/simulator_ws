@@ -1,12 +1,6 @@
-# ROS 2 / colcon build artifacts
 build/
 install/
 log/
-
-# Python cache artifacts
+.vscode/
 __pycache__/
 *.pyc
-
-# Editor / OS files
-.vscode/
-.DS_Store

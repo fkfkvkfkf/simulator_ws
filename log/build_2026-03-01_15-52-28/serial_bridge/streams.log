@@ -1,0 +1,37 @@
+[0.380s] Invoking command in '/home/ryuu/simulator_ws/src/serial_bridge': PYTHONPATH=/home/ryuu/simulator_ws/build/serial_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ryuu/simulator_ws/install/serial_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/serial_bridge build --build-base /home/ryuu/simulator_ws/build/serial_bridge/build install --record /home/ryuu/simulator_ws/build/serial_bridge/install.log --single-version-externally-managed install_data
+[0.522s] running egg_info
+[0.522s] creating ../../build/serial_bridge/serial_bridge.egg-info
+[0.523s] writing ../../build/serial_bridge/serial_bridge.egg-info/PKG-INFO
+[0.523s] writing dependency_links to ../../build/serial_bridge/serial_bridge.egg-info/dependency_links.txt
+[0.523s] writing entry points to ../../build/serial_bridge/serial_bridge.egg-info/entry_points.txt
+[0.523s] writing requirements to ../../build/serial_bridge/serial_bridge.egg-info/requires.txt
+[0.523s] writing top-level names to ../../build/serial_bridge/serial_bridge.egg-info/top_level.txt
+[0.523s] writing manifest file '../../build/serial_bridge/serial_bridge.egg-info/SOURCES.txt'
+[0.524s] reading manifest file '../../build/serial_bridge/serial_bridge.egg-info/SOURCES.txt'
+[0.524s] writing manifest file '../../build/serial_bridge/serial_bridge.egg-info/SOURCES.txt'
+[0.524s] running build
+[0.524s] running build_py
+[0.524s] creating /home/ryuu/simulator_ws/build/serial_bridge/build
+[0.524s] creating /home/ryuu/simulator_ws/build/serial_bridge/build/lib
+[0.524s] creating /home/ryuu/simulator_ws/build/serial_bridge/build/lib/serial_bridge
+[0.524s] copying serial_bridge/serial_bridge.py -> /home/ryuu/simulator_ws/build/serial_bridge/build/lib/serial_bridge
+[0.524s] copying serial_bridge/__init__.py -> /home/ryuu/simulator_ws/build/serial_bridge/build/lib/serial_bridge
+[0.524s] running install
+[0.524s] running install_lib
+[0.525s] creating /home/ryuu/simulator_ws/install/serial_bridge/lib/python3.10/site-packages/serial_bridge
+[0.525s] copying /home/ryuu/simulator_ws/build/serial_bridge/build/lib/serial_bridge/serial_bridge.py -> /home/ryuu/simulator_ws/install/serial_bridge/lib/python3.10/site-packages/serial_bridge
+[0.525s] copying /home/ryuu/simulator_ws/build/serial_bridge/build/lib/serial_bridge/__init__.py -> /home/ryuu/simulator_ws/install/serial_bridge/lib/python3.10/site-packages/serial_bridge
+[0.525s] byte-compiling /home/ryuu/simulator_ws/install/serial_bridge/lib/python3.10/site-packages/serial_bridge/serial_bridge.py to serial_bridge.cpython-310.pyc
+[0.526s] byte-compiling /home/ryuu/simulator_ws/install/serial_bridge/lib/python3.10/site-packages/serial_bridge/__init__.py to __init__.cpython-310.pyc
+[0.526s] running install_data
+[0.526s] creating /home/ryuu/simulator_ws/install/serial_bridge/share/ament_index
+[0.526s] creating /home/ryuu/simulator_ws/install/serial_bridge/share/ament_index/resource_index
+[0.526s] creating /home/ryuu/simulator_ws/install/serial_bridge/share/ament_index/resource_index/packages
+[0.526s] copying resource/serial_bridge -> /home/ryuu/simulator_ws/install/serial_bridge/share/ament_index/resource_index/packages
+[0.526s] copying package.xml -> /home/ryuu/simulator_ws/install/serial_bridge/share/serial_bridge
+[0.526s] running install_egg_info
+[0.528s] Copying ../../build/serial_bridge/serial_bridge.egg-info to /home/ryuu/simulator_ws/install/serial_bridge/lib/python3.10/site-packages/serial_bridge-0.1.0-py3.10.egg-info
+[0.528s] running install_scripts
+[0.541s] Installing serial_bridge script to /home/ryuu/simulator_ws/install/serial_bridge/lib/serial_bridge
+[0.541s] writing list of installed files to '/home/ryuu/simulator_ws/build/serial_bridge/install.log'
+[0.555s] Invoked command in '/home/ryuu/simulator_ws/src/serial_bridge' returned '0': PYTHONPATH=/home/ryuu/simulator_ws/build/serial_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ryuu/simulator_ws/install/serial_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/serial_bridge build --build-base /home/ryuu/simulator_ws/build/serial_bridge/build install --record /home/ryuu/simulator_ws/build/serial_bridge/install.log --single-version-externally-managed install_data

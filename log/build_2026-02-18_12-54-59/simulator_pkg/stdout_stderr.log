@@ -1,0 +1,39 @@
+running egg_info
+creating ../../build/simulator_pkg/simulator_pkg.egg-info
+writing ../../build/simulator_pkg/simulator_pkg.egg-info/PKG-INFO
+writing dependency_links to ../../build/simulator_pkg/simulator_pkg.egg-info/dependency_links.txt
+writing entry points to ../../build/simulator_pkg/simulator_pkg.egg-info/entry_points.txt
+writing requirements to ../../build/simulator_pkg/simulator_pkg.egg-info/requires.txt
+writing top-level names to ../../build/simulator_pkg/simulator_pkg.egg-info/top_level.txt
+writing manifest file '../../build/simulator_pkg/simulator_pkg.egg-info/SOURCES.txt'
+reading manifest file '../../build/simulator_pkg/simulator_pkg.egg-info/SOURCES.txt'
+writing manifest file '../../build/simulator_pkg/simulator_pkg.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ryuu/simulator_ws/build/simulator_pkg/build
+creating /home/ryuu/simulator_ws/build/simulator_pkg/build/lib
+creating /home/ryuu/simulator_ws/build/simulator_pkg/build/lib/simulator_pkg
+copying simulator_pkg/pub_auto_throttle.py -> /home/ryuu/simulator_ws/build/simulator_pkg/build/lib/simulator_pkg
+copying simulator_pkg/__init__.py -> /home/ryuu/simulator_ws/build/simulator_pkg/build/lib/simulator_pkg
+copying simulator_pkg/pub_auto_steering_angle.py -> /home/ryuu/simulator_ws/build/simulator_pkg/build/lib/simulator_pkg
+running install
+running install_lib
+creating /home/ryuu/simulator_ws/install/simulator_pkg/lib/python3.10/site-packages/simulator_pkg
+copying /home/ryuu/simulator_ws/build/simulator_pkg/build/lib/simulator_pkg/pub_auto_throttle.py -> /home/ryuu/simulator_ws/install/simulator_pkg/lib/python3.10/site-packages/simulator_pkg
+copying /home/ryuu/simulator_ws/build/simulator_pkg/build/lib/simulator_pkg/__init__.py -> /home/ryuu/simulator_ws/install/simulator_pkg/lib/python3.10/site-packages/simulator_pkg
+copying /home/ryuu/simulator_ws/build/simulator_pkg/build/lib/simulator_pkg/pub_auto_steering_angle.py -> /home/ryuu/simulator_ws/install/simulator_pkg/lib/python3.10/site-packages/simulator_pkg
+byte-compiling /home/ryuu/simulator_ws/install/simulator_pkg/lib/python3.10/site-packages/simulator_pkg/pub_auto_throttle.py to pub_auto_throttle.cpython-310.pyc
+byte-compiling /home/ryuu/simulator_ws/install/simulator_pkg/lib/python3.10/site-packages/simulator_pkg/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/ryuu/simulator_ws/install/simulator_pkg/lib/python3.10/site-packages/simulator_pkg/pub_auto_steering_angle.py to pub_auto_steering_angle.cpython-310.pyc
+running install_data
+creating /home/ryuu/simulator_ws/install/simulator_pkg/share/ament_index
+creating /home/ryuu/simulator_ws/install/simulator_pkg/share/ament_index/resource_index
+creating /home/ryuu/simulator_ws/install/simulator_pkg/share/ament_index/resource_index/packages
+copying resource/simulator_pkg -> /home/ryuu/simulator_ws/install/simulator_pkg/share/ament_index/resource_index/packages
+copying package.xml -> /home/ryuu/simulator_ws/install/simulator_pkg/share/simulator_pkg
+running install_egg_info
+Copying ../../build/simulator_pkg/simulator_pkg.egg-info to /home/ryuu/simulator_ws/install/simulator_pkg/lib/python3.10/site-packages/simulator_pkg-0.0.0-py3.10.egg-info
+running install_scripts
+Installing pub_auto_steering_angle script to /home/ryuu/simulator_ws/install/simulator_pkg/lib/simulator_pkg
+Installing pub_auto_throttle script to /home/ryuu/simulator_ws/install/simulator_pkg/lib/simulator_pkg
+writing list of installed files to '/home/ryuu/simulator_ws/build/simulator_pkg/install.log'
